@@ -1,0 +1,32 @@
+[18:03:40] === ЗАПУСК ПРИЛОЖЕНИЯ ===
+[18:03:40] Python: 3.8.8 (tags/v3.8.8:024d805, Feb 19 2021, 13:18:16) [MSC v.1928 64 bit (AMD64)]
+[18:03:40] Папка проекта: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1
+[18:03:40] PyQt5 найден: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\lib\site-packages\PyQt5
+[18:03:40] ✅ QT_QPA_PLATFORM_PLUGIN_PATH = C:\Users\Администратор\AppData\Local\Programs\Python\Python38\lib\site-packages\PyQt5\Qt5\plugins\platforms
+[18:03:40] ✅ QT_PLUGIN_PATH = C:\Users\Администратор\AppData\Local\Programs\Python\Python38\lib\site-packages\PyQt5\Qt5\plugins
+[18:03:40]    mediaservice содержит: dsengine.dll, qtmedia_audioengine.dll, wmfengine.dll
+[18:03:40] ✅ PyQt5 импорты — OK
+[18:03:40] main() — старт
+[18:03:40] main(): QT_PLUGIN_PATH = C:\Users\Администратор\AppData\Local\Programs\Python\Python38\lib\site-packages\PyQt5\Qt5\plugins
+[18:03:40] QApplication создан
+[18:03:40] app.addLibraryPath(C:\Users\Администратор\AppData\Local\Programs\Python\Python38\lib\site-packages\PyQt5\Qt5\plugins)
+[18:03:40] MainWindow.__init__ — старт
+[18:03:40] Видео correct: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1\correct.mp4
+[18:03:40] Видео wrong: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1\wrong.mp4
+[18:03:40] Создаю QMediaPlayer...
+[18:03:40] QMediaPlayer availability = <built-in method availability of QMediaPlayer object at 0x0000000003268AF0>
+[18:03:40] ✅ QMediaPlayer создан
+[18:03:40] UI построен
+[18:03:40] MainWindow создан
+[18:03:41] Окно показано — входим в цикл событий
+[18:03:41] _load_vosk_async: ищу модель Vosk
+[18:03:41] Модель найдена: C:/vosk_model
+[18:03:41] VoskLoader: импортирую vosk (lazy)...
+[18:03:41] VoskLoader: загружаю модель из C:/vosk_model
+[18:03:42] VoskLoader: модель загружена
+[18:03:42] ✅ Vosk-модель загружена, микрофон включён
+[18:04:00] Режим: до 10
+[18:04:09] ▶ Видео запущено: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1\correct.mp4
+[18:04:29] ▶ Видео запущено: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1\correct.mp4
+[18:04:49] ▶ Видео запущено: C:\Users\Администратор\AppData\Local\Programs\Python\Python38\math_trainer1\wrong.mp4
+[18:06:57] Приложение закрыто, код=0
